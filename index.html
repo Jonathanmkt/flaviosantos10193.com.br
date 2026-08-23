@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Flávio Santos 10193 — Deputado Estadual</title>
-<meta name="description" content="Flávio Santos, 10193 — candidato a Deputado Estadual por São Paulo, Republicanos.">
+<title>Flávio Henrique Pinto dos Santos — 10193 — Deputado Estadual</title>
+<meta name="description" content="Flávio Henrique Pinto dos Santos, 10193 — candidato a Deputado Estadual por São Paulo, Republicanos.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://flaviosantos10193.com.br/">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:site_name" content="Flávio Santos 10193">
-<meta property="og:title" content="Flávio Santos 10193 — Deputado Estadual">
+<meta property="og:site_name" content="Flávio Henrique Pinto dos Santos — 10193">
+<meta property="og:title" content="Flávio Henrique Pinto dos Santos — 10193 — Deputado Estadual">
 <meta property="og:description" content="Candidato a Deputado Estadual por São Paulo, Republicanos.">
 <meta property="og:url" content="https://flaviosantos10193.com.br/">
 <meta property="og:image" content="https://flaviosantos10193.com.br/assets/flavio.jpg">
@@ -64,28 +64,21 @@
   /* O cargo pretendido e o titulo de maior peso; o nome vem logo abaixo.
      Mesmo desenho ja adotado no site do Fabio Arruda. */
   h1{
-    font-size:clamp(30px,7.5vw,44px);
-    line-height:1.12;
+    /* nome civil completo e longo: escala menor que a de um nome de campanha,
+       senao quebra em tres linhas no telefone */
+    font-size:clamp(26px,6.2vw,38px);
+    line-height:1.16;
     font-weight:800;
     letter-spacing:-.02em;
   }
   h1 .primeiro{
     display:block;
-    font-size:.42em;
+    font-size:.48em;
     font-weight:700;
     letter-spacing:.2em;
     text-transform:uppercase;
     color:var(--amarelo);
     margin-bottom:10px;
-  }
-
-  /* nome civil: exigido por Meta/Google para vincular o anuncio a quem o financia */
-  .nome-civil{
-    margin-top:12px;
-    font-size:clamp(14px,3.8vw,17px);
-    font-weight:600;
-    letter-spacing:.02em;
-    color:var(--texto);
   }
 
   .numero{
@@ -142,12 +135,10 @@
 <body>
 <main>
   <div class="retrato">
-    <img src="assets/flavio.jpg" alt="Retrato de Flávio Santos" width="132" height="132">
+    <img src="assets/flavio.jpg" alt="Retrato de Flávio Henrique Pinto dos Santos" width="132" height="132">
   </div>
 
-  <h1><span class="primeiro">Deputado Estadual</span>Flávio Santos</h1>
-
-  <p class="nome-civil">Flávio Henrique Pinto dos Santos</p>
+  <h1><span class="primeiro">Deputado Estadual</span>Flávio Henrique<br>Pinto dos Santos</h1>
 
   <p class="numero">
     <span class="rotulo">Número</span>
@@ -159,7 +150,6 @@
   </p>
 
   <footer>
-    flaviosantos10193.com.br
     <span class="responsavel">Site e anúncios de responsabilidade de Flávio Henrique Pinto dos Santos<br>
     CNPJ da campanha 68.461.977/0001-40</span>
   </footer>

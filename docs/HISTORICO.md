@@ -25,4 +25,14 @@ a regra.
 **transbordo 0** nas quatro larguras, sem rolagem horizontal. Varredura por "bombeir" em todo o
 repositório: **nenhuma ocorrência**.
 
+**Ainda em 23/08, duas correções do CEO na mesma rodada:**
+1. **O título passou a ser o nome civil completo** ("Flávio Henrique Pinto dos Santos"), no lugar
+   do nome de campanha "Flávio Santos" — a linha de apoio que repetia o nome civil saiu, por ter
+   virado redundante, e a escala do `h1` desceu para `clamp(26px,6.2vw,38px)` para o nome longo
+   caber em duas linhas no telefone. O objetivo é o revisor casar o nome da página com o do
+   documento cadastrado na conta de anúncios, sem interpretar nada.
+2. **`bombeiroflaviosantos.com.br` passou a servir esta mesma página.** O rodapé deixou de citar o
+   domínio, justamente para que o arquivo sirva aos dois; o que difere entre os repositórios é só
+   o `CNAME` e as três URLs de auto-referência.
+
 **Arquivos-chave:** `index.html`, `CNAME`, `assets/flavio.jpg`, `scripts/confere-visual.js`.
